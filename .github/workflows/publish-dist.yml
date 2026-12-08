@@ -22,7 +22,7 @@ jobs:
       - run: npm ci
 
       - name: Install custom @improv-wifi/serial-sdk
-        run: npm install --no-save github:judge2005/sdk-serial-js#v3.0.1-dist
+        run: npm install --no-save github:judge2005/sdk-serial-js#v3.1.1-dist
 
       - run: ./script/build
 
